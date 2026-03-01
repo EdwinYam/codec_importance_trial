@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+test_audio/
+results/
+*.wav
+*.flac
+*.mp3
+.DS_Store
